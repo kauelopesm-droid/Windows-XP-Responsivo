@@ -1,0 +1,393 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'BebasNeue';
+    src: url('../fontes/BebasNeue-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'IDroid';
+    src: url('../fontes/idroid.otf') format('opentype');
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fontes/Roboto-VariableFont_wdth\,wght.ttf') format('truetype');
+}
+
+:root {
+
+    --fonte-padrao: 'BebasNeue', sans-serif;
+    --fonte-android: 'IDroid', sans-serif;
+    --fonte-paragrafos: 'Roboto', sans-serif;
+
+    --azul-principal: #2243DB;
+    --azul-claro: #4D69E8;
+    --azul-suave: #7E94F0;
+
+    --fundo: #EEF3FF;
+    --fundo-secundario: #F8FAFF;
+
+    --texto: #1C2A5C;
+    --borda: #041c88;
+
+    --destaque: #5F7EFF;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--destaque);
+}
+
+main{
+    background-color: white;
+    width: 95%;
+    min-width: 250px;
+    max-width: 800px;
+    margin: auto;
+    margin-bottom: 40px;
+    padding: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    box-shadow: 4px 4px 10px rgba(0,0,0,.45);
+}
+
+img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.pequena{
+    max-width: 350px;
+    margin: auto;
+    display: block;
+}
+
+header{
+    background-image: linear-gradient(to bottom,#2754e9,#1C2A5C);
+    text-align: center;
+    padding: 20px;
+}
+
+header h1{
+    font-family: var(--fonte-padrao);
+    color: white;
+    text-shadow: 4px 4px 4px rgba(0,0,0,.5);
+    font-size: clamp(2rem,7vw,3.7rem);
+}
+
+header p{
+    width: 100%;
+    max-width: 400px;
+    margin: 10px auto;
+    padding: 0 10px;
+    color: white;
+    font-family: var(--fonte-paragrafos);
+    font-size: clamp(.95rem,3vw,1.2rem);
+    line-height: 1.5em;
+}
+
+nav{
+    background-color: #1C2A5C;
+    padding: 10px;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+nav a{
+    font-family: var(--fonte-paragrafos);
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+nav a:hover{
+    background-color: #030e35;
+    color: #4D69E8;
+}
+
+/* =========================
+   MÚSICA
+========================= */
+
+.musica{
+    text-align: center;
+    background-color: var(--azul-suave);
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+.musica h2{
+    margin-bottom: 10px;
+}
+
+.musica audio{
+    width: 100%;
+    max-width: 450px;
+    margin-top: 10px;
+}
+
+audio{
+    width: 100%;
+}
+
+/* =========================
+   TÍTULOS
+========================= */
+
+main h1{
+    font-family: var(--fonte-android);
+    color: #10301C;
+    margin-bottom: 15px;
+}
+
+main h2{
+    background-image: linear-gradient(to right,#5F7EFF,white);
+    padding: 5px;
+    font-family: var(--fonte-android);
+    color: var(--texto);
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+main h3{
+    background-color: #1731A8;
+    color: white;
+    font-family: var(--fonte-paragrafos);
+    padding: 10px;
+    border-radius: 10px 10px 0 0;
+}
+
+/* =========================
+   TEXTO
+========================= */
+
+main p{
+    font-family: var(--fonte-paragrafos);
+    margin: 20px 0;
+    text-align: justify;
+    text-indent: 25px;
+    line-height: 1.7em;
+}
+
+main a{
+    color: #084625;
+    background-color: #39f38777;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 2px 4px;
+    border-radius: 4px;
+}
+
+main a:hover{
+    text-decoration: underline;
+}
+
+/* =========================
+   LISTAS
+========================= */
+
+main ul{
+    margin-bottom: 20px;
+}
+
+main li{
+    font-family: var(--fonte-paragrafos);
+    list-style-position: inside;
+    margin: 15px 0 15px 15px;
+    line-height: 1.6em;
+}
+
+/* =========================
+   VÍDEO RESPONSIVO
+========================= */
+
+.video{
+    background-color: #1731A8;
+    margin: 0 -10px 20px -10px;
+    padding: 20px;
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+}
+
+.video iframe{
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 90%;
+    height: 90%;
+    border: 0;
+}
+
+/* =========================
+   ASIDE
+========================= */
+
+aside{
+    background-color: var(--azul-suave);
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+aside p{
+    margin: 20px;
+}
+
+aside ul{
+    list-style-position: inside;
+    list-style-type: '\2714\00A0\00A0';
+    margin: 20px;
+}
+
+aside li{
+    margin: 10px 0;
+}
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer{
+    background-color: #1731A8;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-family: var(--fonte-paragrafos);
+    font-size: .9rem;
+}
+
+footer a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover{
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 768px){
+
+    main{
+        width: 96%;
+    }
+
+    header{
+        padding: 18px;
+    }
+
+    nav{
+        gap: 6px;
+    }
+
+    nav a{
+        padding: 8px 12px;
+    }
+
+    main p{
+        text-indent: 20px;
+    }
+
+}
+
+@media (max-width: 480px){
+
+    header{
+        padding: 15px;
+    }
+
+    header h1{
+        font-size: 2rem;
+    }
+
+    header p{
+        font-size: .95rem;
+    }
+
+    nav{
+        justify-content: center;
+    }
+
+    nav a{
+        font-size: .95rem;
+        padding: 8px 10px;
+    }
+
+    main{
+        width: 98%;
+        padding: 8px;
+    }
+
+    main h1{
+        font-size: 1.7rem;
+    }
+
+    main h2{
+        font-size: 1.2rem;
+    }
+
+    main p{
+        font-size: 1rem;
+        text-indent: 18px;
+    }
+
+    aside{
+        font-size: .95rem;
+    }
+
+}
+
+@media (max-width: 320px){
+
+    header h1{
+        font-size: 1.6rem;
+    }
+
+    header p{
+        font-size: .85rem;
+    }
+
+    nav{
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    nav a{
+        text-align: center;
+    }
+
+    main h1{
+        font-size: 1.4rem;
+    }
+
+    main h2{
+        font-size: 1.05rem;
+    }
+
+    main p,
+    main li{
+        font-size: .9rem;
+    }
+
+}
